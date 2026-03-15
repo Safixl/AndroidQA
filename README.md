@@ -27,7 +27,7 @@
 2. Поместить файл в папку проекта:
 
 ```
-apps/vkvideo.apk
+apps/com.vk.vkvideo.apk
 ```
 
 ---
